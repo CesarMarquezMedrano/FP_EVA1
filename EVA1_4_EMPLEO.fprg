@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1_4_EMPLEO"/>
+        <attribute name="authors" value="cmarq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-01 11:28:49 a. m."/>
+        <attribute name="created" value="Y21hcnE7REVTS1RPUC0zQ1FBNTZBOzIwMjUtMDgtMzE7MDg6Mjc6MzQgcC4gbS47MzAyOA=="/>
+        <attribute name="edited" value="Y21hcnE7REVTS1RPUC0zQ1FBNTZBOzIwMjUtMDktMDE7MTE6Mjg6NDkgYS4gbS47MjszMTIx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Empleo:&quot;" newline="False"/>
+            <output expression="&quot;Ingeniero Civil&quot;" newline="True"/>
+            <output expression="&quot;Salario:&quot;" newline="False"/>
+            <output expression="15000" newline="True"/>
+            <output expression="&quot;Horas a la semana:&quot;" newline="False"/>
+            <output expression="40" newline="True"/>
+            <output expression="&quot;&#191;Requiere ingles?&quot;" newline="True"/>
+            <output expression="false" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

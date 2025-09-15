@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1_12_OPERACIONES_BOLEANAS"/>
+        <attribute name="authors" value="cmarq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-10 05:03:11 p. m."/>
+        <attribute name="created" value="Y21hcnE7REVTS1RPUC0zQ1FBNTZBOzIwMjUtMDktMDk7MTA6Mzk6MDkgYS4gbS47MzAxNw=="/>
+        <attribute name="edited" value="Y21hcnE7REVTS1RPUC0zQ1FBNTZBOzIwMjUtMDktMTA7MDU6MDM6MTEgcC4gbS47MTszMTIw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="califa" type="Real" array="False" size=""/>
+            <output expression="&quot;Introduce la calificacion&quot;" newline="True"/>
+            <input variable="califa"/>
+            <if expression="">
+                <then>
+                    <output expression="&quot;FUGA A DISNEY&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;AZOTES!!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1_5_VARIABLES"/>
+        <attribute name="authors" value="cmarq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-31 08:39:27 p. m."/>
+        <attribute name="created" value="Y21hcnE7REVTS1RPUC0zQ1FBNTZBOzIwMjUtMDgtMzE7MDg6MzM6NDcgcC4gbS47MzAyOQ=="/>
+        <attribute name="edited" value="Y21hcnE7REVTS1RPUC0zQ1FBNTZBOzIwMjUtMDgtMzE7MDg6Mzk6MjcgcC4gbS47MTszMTQx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nombre" type="String" array="False" size=""/>
+            <assign variable="nombre" expression="&quot;CESAR MARQUEZ&quot;"/>
+            <output expression="nombre" newline="True"/>
+            <declare name="edad" type="Integer" array="False" size=""/>
+            <assign variable="edad" expression="18"/>
+            <output expression="edad" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
